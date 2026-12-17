@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.27.0",
-    "generatedAt": "2026-12-17T00:25:09.202576345Z",
+    "version": "1.28.0",
+    "generatedAt": "2026-12-17T00:29:24.200446417Z",
     "templateType": "trip_b",
     "propertyId": "555c31f1-1a55-472e-917f-cce9a7d96687",
     "homepageId": "01a1e1e8-2e92-7892-9a4b-ae4c9121f3ad"
@@ -519,8 +519,8 @@
             "blockId": null
           },
           {
-            "id": "01a1f7d6-8c1e-7e6c-8129-28afdb7ae154",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/hk0SKEiwlIjT.jpg",
+            "id": "01a28163-a401-7a32-b309-dc972eecb690",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/YmZci26Nsfdh.jpg",
             "sortOrder": 6,
             "description": "",
             "isSelected": true,
@@ -567,8 +567,8 @@
             "blockId": null
           },
           {
-            "id": "01a1f7d6-8c1f-7046-8c4f-daa454d62c08",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/1N4VaC7L69RI.jpg",
+            "id": "01a28163-a406-760b-bd99-7ba1b48932a4",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/ZSWEhjPiodCy.jpg",
             "sortOrder": 12,
             "description": "",
             "isSelected": true,
@@ -5164,8 +5164,8 @@
                     "blockId": null
                   },
                   {
-                    "id": "01a21683-1eb2-7d06-b21e-30c3ed2749b3",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1e1e8-2e92-7892-9a4b-ae4c9121f3ad/index_hero/1795674021074-cfaqjty9q1.jpg",
+                    "id": "01a28167-4dc6-7868-91dc-cf1fc5895699",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1e1e8-2e92-7892-9a4b-ae4c9121f3ad/index_hero/1797467360060-v8wf5z5u9i.jpg",
                     "sortOrder": 5,
                     "description": "",
                     "isSelected": true,
